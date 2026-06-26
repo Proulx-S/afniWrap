@@ -21,6 +21,15 @@ becomes the only place AFNI wrappers live.
 - [`bassWrap-func`](https://github.com/Proulx-S/bassWrap-func) — AFNI design setup / stimulus design management
 - [`bassWrap-reg`](https://github.com/Proulx-S/bassWrap-reg) — AFNI registration wrappers
 
+### Wrappers living here
+
+- **`afni_genXmat.m`** — generate a `3dDeconvolve` design matrix without fitting any
+  data (`-nodata` + `-x1D_stop`) and read it back into MATLAB. Authored here (new),
+  not migrated. It is the single AFNI call in the native-MATLAB OLS deconvolution
+  workflow (`vfMRItools/fitGlmOls`, `glmFtest`, `getTentResp`, `getVolRespOls`), which
+  replaces the sunsetted `bassWrap-func` 3dDeconvolve fit/stat wrappers: AFNI builds
+  the design matrix, MATLAB does the fit and all statistics.
+
 ### Migrated wrappers
 
 _(none yet — this list grows as functions are pulled over)_
