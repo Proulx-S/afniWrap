@@ -1,0 +1,7 @@
+
+# throwaway scratch (see bass genesis.md "Scratch files"): ignored, folder kept via .gitkeep
+scratch/*
+!scratch/.gitkeep
+
+# agent worktrees: never commit as a gitlink, and never let gitClone.m auto-stash them
+.claude/worktrees/
